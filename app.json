@@ -1,42 +1,49 @@
 {
-  "expo": {
-    "name": "my_APP",
-    "slug": "my_APP",
-    "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
-    "scheme": "myapp",
-    "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
-    "ios": {
-      "supportsTablet": true
+  "cli": {
+    "version": ">= 16.17.4",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "channel": "development"
     },
-    "android": {
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/images/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+    "preview": {
+      "android": {
+        "buildType": "apk"
       },
-      "edgeToEdgeEnabled": true
+      "distribution": "internal",
+      "channel": "preview"
     },
-    "web": {
-      "bundler": "metro",
-      "output": "static",
-      "favicon": "./assets/images/favicon.png"
+    "production": {
+      "autoIncrement": true,
+      "channel": "production"
+    }
+  },
+  "submit": {
+    "production": {}
+  },
+  "extra": {
+    "eas": {
+      "projectId": "1f3e1596-e49a-4e8d-862f-154b82efe114"
+    }
+  },
+  "expo": {
+    "android": {
+      "package": "com.owen_decastro.my_app"
     },
-    "plugins": [
-      "expo-router",
-      [
-        "expo-splash-screen",
-        {
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
-          "resizeMode": "contain",
-          "backgroundColor": "#ffffff"
-        }
-      ]
-    ],
-    "experiments": {
-      "typedRoutes": true
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/1f3e1596-e49a-4e8d-862f-154b82efe114"
+    },
+    "ios": {},
+    "extra": {
+      "eas": {
+        "projectId": "1f3e1596-e49a-4e8d-862f-154b82efe114"
+      }
     }
   }
 }
